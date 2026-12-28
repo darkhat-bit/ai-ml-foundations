@@ -1,0 +1,30 @@
+# Private / local-only folders
+IGNORE/
+Reference/
+
+# Editor / IDE
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+tempCodeRunnerFile.py
+
+# Environment / secrets
+.env
+.env.*
+
+# Documents (keep local only)
+*.pdf
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
