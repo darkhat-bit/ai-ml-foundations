@@ -9,46 +9,39 @@ This repository serves as a portfolio highlighting my readiness for AI engineeri
 ## 🏗️ Repository Architecture
 
 ```text
-LINEAR_ALGEBRA_LEARNING/
+Linear_Algebra_Learning/
 │
-├── matplotlib/                             # Advanced Data Visualization & Layouts
-│   ├── 01_sine_wave_line_plot.py           # Continuous mathematical curves generation
-│   ├── 02_custom_multi_curve_plot.py       # Custom plot styling, axis legends & formatting
-│   ├── 03_matplotlib_subplots_grid.py      # Grid axis orchestration and side-by-side plots
-│   ├── 04_bar_chart_and_scatter_plot.py    # Categorical and numerical variable distributions
-│   ├── 05_delivery_route_optimizer_...    # Spatial route plotting with dynamic arrows
-│   ├── 06_climate_analytics_heatmap.py     # Multidimensional weather matrix visualizations
-│   ├── 07_user_age_distribution_hist.py   # Statistical age distribution curves
-│   ├── 08_dashboard_layout_subplo2grid.py  # Dashboard creation using custom spanning grids
-│   └── 09_numpy_matplotlib_cheat_sheet.py  # Foundational developer reference manual
+├── numpy/                                  # High-Performance Computing & Math Core (01–13)
+│   ├── 01_numpy_newaxis_vector_dimensions.py
+│   ├── 02_linear_algebra_determinants_and_svd.py
+│   ├── 03_numpy_boolean_masking_where_and_relu.py
+│   ├── 04_numpy_indexing_slicing_and_fancy_selection.py
+│   ├── 05_linear_algebra_matrix_transformations_and_norms.py
+│   ├── 06_numpy_internal_memory_layout_and_strides.py
+│   ├── 07_numpy_conditional_search_and_coordinate_unraveling.py
+│   ├── 08_numpy_manual_stride_traversal_using_ctypes.py
+│   ├── 09_numpy_dot_and_cross_product.py
+│   ├── 10_numpy_cramers_rule.py
+│   ├── 11_change_of_basis.py
+│   ├── 12_numpy_eigenvalues_eigenvectors.py
+│   └── 13_numpy_gram_schmidt_orthogonalization.py
 │
-├── numpy/                                  # High-Performance Computing & Math Core
-│   ├── 100_numpy_challenges/               # Logic building and edge case debugging drills
-│   │   └── numpy_challenges_01_to_100.py   # Complete set of coding drills from 1 to 100
-│   ├── 01_numpy_newaxis_vector_dims.py     # Reshaping and vector axes alterations
-│   ├── 02_linear_algebra_det_and_svd.py    # Multi-dimensional singular value matrix factors
-│   ├── 03_numpy_boolean_mask_where_relu.py # Array values filtering and ReLU activation layers
-│   ├── 04_numpy_indexing_slicing_fancy.py  # Data extraction via advanced vector slicing
-│   ├── 05_linear_algebra_matrix_trans...   # L2 Norm transformations and inverse properties
-│   ├── 06_numpy_internal_memory_layout.py  # Strides tracking and item byte sizing
-│   ├── 07_numpy_conditional_search_coor.py # Multi-dimensional matrix index mapping
-│   ├── 08_numpy_manual_stride_traversal.py # Low-level memory pointers via Ctypes traversal
-│   └── numpy_reference_notes.pdf           # Theory concepts manual
+├── projects/                               # End-to-End NumPy & Linear Algebra Pipelines (01–08)
+│   ├── 01_movie_recommendation_system_cosine_similarity.py
+│   ├── 02_mini_ml_pipeline_relu_scaling_forward_pass.py
+│   ├── 03_batch_normalization_and_outlier_detection.py
+│   ├── 04_cv_bounding_box_cropper_and_batch_flattener.py
+│   ├── 05_gaussian_matrix_outliers_coordinate_mapper.py
+│   ├── 06_numpy_distance_matrix_and_routing_logic.py
+│   ├── 07_neural_network_layer_engine.py
+│   └── 08_matrix_calculator.py
 │
-├── pandas/                                 # Data Manipulation & Structuring (In Progress)
-│
-└── projects/                               # Production-Grade End-to-End AI Pipelines
-    ├── 01_movie_recommendation_system...   # Content-based ML engine via Cosine Similarity
-    ├── 02_mini_ml_pipeline_relu_scaling... # Array processing pipeline forward-pass model
-    ├── 03_batch_normalization_outlier.py   # Standardized Z-scores and outlier anomalies
-    ├── 04_cv_bounding_box_cropper_flatt.py # Spatial object cropping and batch flattener
-    ├── 05_gaussian_matrix_outliers_coor.py # Vector variance mapping and tracking loops
-    ├── 06_greedy_tsp_route_optimizer_numpy.py
-    ├── 07_neural_network_layer_engine.py   # Neural network layer forward pass & grid dashboard
-    ├── movie_recommendation_analysis.png   # ML recommendation analytical output graphs
-    ├── vector_class_from_scratch_with_oops.py # Pure Python vector matrix mechanics class
-    └── vectors.ipynb                       # Vector operations exploration workspace
+├── movie_recommendation_analysis.png       # ML recommendation analytical output graph
+├── vector_class_from_scratch_with_oops.py  # Pure Python vector class implementation
+└── vectors.ipynb                           # Vector operations exploration notebook
 ```
+
+> **Note:** `matplotlib/` and `numpy/100_numpy_challenges/` have been moved to [`../../01_Python_Libraries/`](../../01_Python_Libraries/).
 
 ---
 
@@ -60,7 +53,7 @@ LINEAR_ALGEBRA_LEARNING/
 * **Outcome:** Recommends the highest matching items based on user consumption historical indices and outputs an analytical performance dashboard (`movie_recommendation_analysis.png`).
 
 ### 🚚 2. Greedy TSP Route Optimizer
-* **Location:** `matplotlib/05_delivery_route_optimizer_greedy_algo.py` & `projects/06_greedy_tsp_route_optimizer_numpy.py`
+* **Location:** `../../01_Python_Libraries/matplotlib/05_delivery_route_optimizer_greedy_algo.py` & `projects/06_numpy_distance_matrix_and_routing_logic.py`
 * **Concepts:** Euclidean Distance Matrices, Linear Dependency validation, and nearest-neighbor search logic.
 * **Outcome:** Simulates an industry-grade path routing mechanism, rendering dynamic directional spatial arrow traces on top of custom heatmaps.
 
